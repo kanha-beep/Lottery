@@ -8,18 +8,18 @@ export const api = axios.create({
 export const API_URL = import.meta.env.VITE_API_URL || "http://localhost:3000";
 
 export const authApi = {
-  register: (payload) => api.post("/auth/register", payload),
-  login: (payload) => api.post("/auth/login", payload),
-  logout: () => api.post("/auth/logout"),
-  me: () => api.get("/auth/me"),
+  register: (payload) => api.post("/api/auth/register", payload),
+  login: (payload) => api.post("/api/auth/login", payload),
+  logout: () => api.post("/api/auth/logout"),
+  me: () => api.get("/api/auth/me"),
 };
 
 export const lotteryApi = {
-  overview: () => api.get("/lottery/overview"),
-  generate: () => api.post("/lottery/generate"),
-  verify: (payload) => api.post("/lottery/verify", payload),
-  issueUserNumber: () => api.post("/lottery/issue-user-number"),
-  getUserNumber: () => api.get("/lottery/my-number"),
-  getUserProfile: () => api.get("/lottery/me"),
-  verifyUserToken: () => api.post("/lottery/verify-user-token"),
+  overview: () => api.get("/api/lottery/overview"),
+  generate: () => api.post("/api/lottery/generate"),
+  verify: (payload) => api.post("/api/lottery/verify", payload),
+  issueUserNumber: () => api.post("/api/lottery/issue-user-number"),
+  getUserNumber: () => api.get("/api/lottery/my-number"),
+  getUserProfile: () => api.get("/api/lottery/me"),
+  verifyUserToken: () => api.post("/api/lottery/verify-user-token"),
 };
